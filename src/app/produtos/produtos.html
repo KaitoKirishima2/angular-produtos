@@ -1,0 +1,22 @@
+<p>{{ produtos.length }} produtos cadastrados</p>
+
+@for (produto of produtos; track produto.id) {
+  
+  @if (produto.preco > 100) {
+    <p>Produto {{ produto.nome }} tem preço acima de 100</p>
+  }
+
+  @if (temCasasDecimais(produto.preco)) {
+    <p>Produto {{ produto.nome }} tem casas decimais</p>
+  }
+  
+}
+@for (produto of produtos; track produto.nome) {
+  @if (produto.nome.includes('Notebook')) {
+    <p>achou!</p>
+  } @else {
+    <p>Não achou</p>
+  }
+}
+
+<a href="/produtos/novo">Cadastrar novo produto</a>
