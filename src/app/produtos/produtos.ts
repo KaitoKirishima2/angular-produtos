@@ -13,7 +13,6 @@ interface Produto {
   templateUrl: './produtos.html',
 })
 export class Produtos {
-  
   protected readonly produtos: Produto[] = [
     { id: 1, nome: 'Produto A', preco: 10.99 },
     { id: 2, nome: 'Produto B', preco: 150 },
@@ -24,5 +23,4 @@ export class Produtos {
     const caracteres = preco.toString().split('');
     return caracteres.findIndex((caractere) => caractere === '.') !== -1;
   }
-  
 }
